@@ -1,0 +1,5 @@
+* **Single quotes freeze**
+* **Braces read variables**
+* **Parentheses run commands**
+* **Directory paths only**
+* **Subshells fork text**
