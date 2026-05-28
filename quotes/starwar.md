@@ -1,0 +1,5 @@
+"May the Force be with you"
+"I find your lack and failth disturbing"
+"I am your father"
+"do or do not. There is no try"
+"I have got a bad feeling about this "
